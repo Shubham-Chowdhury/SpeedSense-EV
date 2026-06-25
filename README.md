@@ -47,5 +47,5 @@ Camera → YOLOv8 Detection → Python Processing → ESP32 → OLED Display
 
 ## Author
 
-Shubham Chowdhury
+Shubham Chowdhury (ShadeC)
 B.Tech CSE (AI & ML), LPU
